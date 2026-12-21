@@ -85,7 +85,7 @@
     "unplugin-utils": "^0.3.2"
   },
   "devDependencies": {
-    "@sxzz/eslint-config": "^8.7.0",
+    "@sxzz/eslint-config": "^9.0.0",
     "@sxzz/prettier-config": "^2.3.3",
     "@ts-macro/language-plugin": "^0.3.7",
     "@types/node": "^26.6.5",
