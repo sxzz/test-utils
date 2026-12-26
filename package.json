@@ -32,7 +32,7 @@
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.29.0",
+      "version": "12.31.0",
       "onFail": "download"
     }
   },
@@ -89,7 +89,7 @@
     "@sxzz/prettier-config": "^2.3.3",
     "@ts-macro/language-plugin": "^0.3.7",
     "@types/node": "^26.6.5",
-    "@typescript/native-preview": "npm:typescript@~7.0.2",
+    "@typescript/native-preview": "npm:typescript@~7.1.0",
     "@volar/typescript": "^2.4.28",
     "@vue/language-core": "^3.3.13",
     "bumpp": "^12.3.0",
